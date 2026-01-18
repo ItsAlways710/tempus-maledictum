@@ -2,25 +2,25 @@
 
 ---
 
-- [Preamble](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#preamble)
-- [Installation](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#installation)
-  - [Pre-Installation](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#pre-installation)
-    - [Installing Microsoft Visual C++ Redistributable Package](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#installing-microsoft-visual-c-redistributable-packages)
-      - [Visual Studio 2015, 2017, 2019, and 2022](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#visual-studio-2015-2017-2019-and-2022)
-      - [Visual Studio 2012 (VC++ 11.0) Update 4](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#visual-studio-2012-vc-110-update-4)
-    - [Steam Config](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#steam-config)
-      - [Disable the Steam Overlay](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#disable-the-steam-overlay)
-    - [Change Steams Update Behavior](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#change-steams-update-behavior)
-    - [Set the Game language to English](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#set-the-game-language-to-english)
-    - [Clean Skyrim](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#clean-skyrim)
-  - [Using Wabbajack](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#using-wabbajack)
-    - [Preparations](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#preparations)
-      - [Problems with Wabbajack](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#problems-with-wabbajack)
-- [Post Installation](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#post-installation)
-- [Controller Support](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#controller-support)
-- [Ultrawide Support](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#ultrawide-support)
-- [FAQ](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#faq)
-- [Contact](https://github.com/LivelyDismay/tempus-maledictum/blob/main/README.md#contact)
+- [Preamble](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#preamble)
+- [Installation](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#installation)
+  - [Pre-Installation](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#pre-installation)
+    - [Installing Microsoft Visual C++ Redistributable Package](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#installing-microsoft-visual-c-redistributable-packages)
+      - [Visual Studio 2015, 2017, 2019, and 2022](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#visual-studio-2015-2017-2019-and-2022)
+      - [Visual Studio 2012 (VC++ 11.0) Update 4](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#visual-studio-2012-vc-110-update-4)
+    - [Steam Config](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#steam-config)
+      - [Disable the Steam Overlay](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#disable-the-steam-overlay)
+    - [Change Steams Update Behavior](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#change-steams-update-behavior)
+    - [Set the Game language to English](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#set-the-game-language-to-english)
+    - [Clean Skyrim](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#clean-skyrim)
+  - [Using Wabbajack](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#using-wabbajack)
+    - [Preparations](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#preparations)
+      - [Problems with Wabbajack](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#problems-with-wabbajack)
+- [Post Installation](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#post-installation)
+- [Controller Support](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#controller-support)
+- [Ultrawide Support](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#ultrawide-support)
+- [FAQ](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#faq)
+- [Contact](https://github.com/ItsAlways710/tempus-maledictum/blob/main/README.md#contact)
 
 ---
 
@@ -39,13 +39,13 @@ To that end, I like new content. I like new areas, new quests, new NPCs, new wea
 
 This list is NOT built with Survival Mode in mind. I don't play it. I don't like it. If you choose to play Tempus in Survival difficulty, I don't know if any issues may arise from that, and it is unlikely I can help with such issues.
 
-Is Tempus for you? I don't know. [Maybe this video will help!](https://youtu.be/er1BWVSfRKk)
+This was Lively's original preamble, and it still holds true, every word. 
 
-I also stream on [Twitch](https://www.twitch.tv/livelynj/) sometimes.
+Is Tempus for you? I don't know. [Maybe this video will help!](https://youtu.be/er1BWVSfRKk)
 
 **Please read this readme in its entirety.**
 
-**Please [read the FAQ](https://github.com/LivelyDismay/tempus-maledictum/blob/main/faq.md) again before reporting an issue or asking me a question.**
+**Please [read the FAQ](https://github.com/ItsAlways710/tempus-maledictum/blob/main/faq.md) again before reporting an issue or asking me a question.**
 
 **Please consult the in-game Tempus Maledictum Beginner's Guide book. It is added to your inventory automatically when you start a new game.**
 
@@ -125,7 +125,7 @@ It's always a good idea to make sure you're logged in to Nexus via Wabbajack's s
 
 Click the `Play` arrow. If you have a Nexus Premium account, all of your downloads will be automated. Without Premium, you will need to manually click the Download button for each mod. Installation will be automated regardless of your account status.
 
-Once Wabbajack turns green and says `Installation Complete`, please [move on to the Post Installation section.](https://github.com/LivelyDismay/tempus-maledictum/blob/main/postinstall.md)
+Once Wabbajack turns green and says `Installation Complete`, please [move on to the Post Installation section.](https://github.com/ItsAlways710/tempus-maledictum/blob/main/postinstall.md)
 
 If Wabbajack turns red and says `Installation Failed`, please keep reading.
 
@@ -168,13 +168,13 @@ Updating is like installing. You only have to make sure that you select the same
 
 ## Post Installation
 
-This section [has been moved to its own page, just to really make it stand out in its importance.](https://github.com/LivelyDismay/tempus-maledictum/blob/main/postinstall.md)
+This section [has been moved to its own page, just to really make it stand out in its importance.](https://github.com/ItsAlways710/tempus-maledictum/blob/main/postinstall.md)
 
 ---
 
 ## Controller Support
 
-I don't play with a Controller. If someone wants to set up a Controller config, I'd be more than happy to include it in the modlist and post it here. Until then, you're on your own. Sorry.
+WIP
 
 ---
 
@@ -186,12 +186,11 @@ I do not own an Ultrawide monitor. There are some mods in a separator in MO2 tha
 
 ## FAQ
 
-[I've compiled the most common questions into one handy spot!](https://github.com/LivelyDismay/tempus-maledictum/blob/main/faq.md) Please check this out first, then come on over to [my Discord](https://discord.gg/livelymods) if you need further assistance.
+[I've compiled the most common questions into one handy spot!](https://github.com/ItsAlways710/tempus-maledictum/blob/main/faq.md) Please check this out first, then come on over to [Lively's Modding Hub Discord](https://discord.gg/livelymods) if you need further assistance.
 
 ---
 
 ## Contact
 
-I'm always available on [my own personal Discord Server](https://discord.gg/livelymods).
-
+I'm always available on [Lively's Modding Hub Discord](https://discord.gg/livelymods).
 
